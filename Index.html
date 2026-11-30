@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Maison Crème - A little French indulgence. Discover handcrafted cakes, pastries and desserts.">
+  <title>Maison Crème | Patisserie & Café</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body>
+
+  <div class="announcement">
+    A little sweetness makes every day better.
+  </div>
+
+  <header class="header">
+    <a href="#" class="logo">
+      MAISON <span>CRÈME</span>
+      <small>PÂTISSERIE & CAFÉ</small>
+    </a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">
+      <i data-lucide="menu"></i>
+    </button>
+
+    <nav class="nav" id="nav">
+      <a href="#home">Home</a>
+      <a href="#menu">Our Menu</a>
+      <a href="#story">Our Story</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#contact">Visit Us</a>
+    </nav>
+
+    <a href="#menu" class="header-btn">Explore Menu <i data-lucide="arrow-up-right"></i></a>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <p class="eyebrow">FRESHLY BAKED · MADE WITH LOVE</p>
+
+        <h1>A little piece<br>of <em>heaven.</em></h1>
+
+        <p class="hero-description">
+          Delicate pastries, handcrafted desserts and moments
+          worth slowing down for. Welcome to our little corner
+          of sweetness.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#menu" class="primary-btn">Discover our menu <i data-lucide="arrow-up-right"></i></a>
+          <a href="#story" class="text-btn">Our story</a>
+        </div>
+
+        <div class="hero-note">
+          <span class="note-line"></span>
+          <span>BAKED FRESH. SERVED WITH LOVE.</span>
+        </div>
+      </div>
+
+      <div class="hero-image">
+        <img
+          src="https://images.unsplash.com/photo-1486427944299-d1955d23e34d?w=1200&auto=format&fit=crop&q=85"
+          alt="Beautiful handcrafted pastries">
+        <div class="image-tag">
+          <span>01 / 04</span>
+          <span>THE ART OF SWEETNESS</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- INTRO STRIP -->
+
+    <section class="intro-strip">
+      <span>HANDCRAFTED DAILY</span>
+      <i data-lucide="asterisk"></i>
+      <span>QUALITY INGREDIENTS</span>
+      <i data-lucide="asterisk"></i>
+      <span>MADE WITH PASSION</span>
+      <i data-lucide="asterisk"></i>
+      <span>A LITTLE JOY IN EVERY BITE</span>
+    </section>
+
+    <!-- MENU -->
+
+    <section class="menu-section section-padding" id="menu">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">A TASTE OF HAPPINESS</p>
+          <h2>Our little <em>indulgences.</em></h2>
+        </div>
+        <p class="section-description">
+          Thoughtfully crafted treats, made to turn
+          ordinary moments into something special.
+        </p>
+      </div>
+
+      <div class="filters">
+        <button class="filter-btn active" data-filter="all">All treats</button>
+        <button class="filter-btn" data-filter="cakes">Cakes</button>
+        <button class="filter-btn" data-filter="pastries">Pastries</button>
+        <button class="filter-btn" data-filter="desserts">Desserts</button>
+      </div>
+
+      <div class="product-grid">
+
+        <article class="product-card" data-category="cakes">
+          <div class="product-image">
+            <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=700&auto=format&fit=crop&q=85" alt="Chocolate cake">
+            <span class="product-label">BESTSELLER</span>
+          </div>
+          <div class="product-info">
+            <div>
+              <h3>Midnight Chocolate</h3>
+              <p>Rich chocolate layered cake</p>
+            </div>
+            <span class="price">₹450</span>
+          </div>
+          <button class="add-btn" data-name="Midnight Chocolate" data-price="450">
+            Add to basket <i data-lucide="plus"></i>
+          </button>
+        </article>
+
+        <article class="product-card" data-category="pastries">
+          <div class="product-image">
+            <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=700&auto=format&fit=crop&q=85" alt="Fresh croissants">
+          </div>
+          <div class="product-info">
+            <div>
+              <h3>Butter Croissant</h3>
+              <p>Flaky, golden and buttery</p>
+            </div>
+            <span class="price">₹120</span>
+          </div>
+          <button class="add-btn" data-name="Butter Croissant" data-price="120">
+            Add to basket <i data-lucide="plus"></i>
+          </button>
+        </article>
+
+        <article class="product-card" data-category="desserts">
+          <div class="product-image">
+            <img src="https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?w=700&auto=format&fit=crop&q=85" alt="Tiramisu dessert">
+            <span class="product-label">CHEF'S PICK</span>
+          </div>
+          <div class="product-info">
+            <div>
+              <h3>Classic Tiramisu</h3>
+              <p>Coffee, cream and cocoa</p>
+            </div>
+            <span class="price">₹280</span>
+          </div>
+          <button class="add-btn" data-name="Classic Tiramisu" data-price="280">
+            Add to basket <i data-lucide="plus"></i>
+          </button>
+        </article>
+
+        <article class="product-card" data-category="cakes">
+          <div class="product-image">
+            <img src="https://images.unsplash.com/photo-1464195244916-405fa0a82545?w=700&auto=format&fit=crop&q=85" alt="Strawberry cake">
+          </div>
+          <div class="product-info">
+            <div>
+              <h3>Berry Blush</h3>
+              <p>Strawberry cream cake</p>
+            </div>
+            <span class="price">₹390</span>
+          </div>
+          <button class="add-btn" data-name="Berry Blush" data-price="390">
+            Add to basket <i data-lucide="plus"></i>
+          </button>
+        </article>
+
+        <article class="product-card" data-category="pastries">
+          <div class="product-image">
+            <img src="https://images.unsplash.com/photo-1623334044303-241021148842?w=700&auto=format&fit=crop&q=85" alt="Fresh bakery muffins">
+          </div>
+          <div class="product-info">
+            <div>
+              <h3>Vanilla Muffin</h3>
+              <p>Soft centre, golden top</p>
+            </div>
+            <span class="price">₹95</span>
+          </div>
+          <button class="add-btn" data-name="Vanilla Muffin" data-price="95">
+            Add to basket <i data-lucide="plus"></i>
+          </button>
+        </article>
+
+        <article class="product-card" data-category="desserts">
+          <div class="product-image">
+            <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?w=700&auto=format&fit=crop&q=85" alt="Creamy dessert">
+          </div>
+          <div class="product-info">
+            <div>
+              <h3>Vanilla Panna Cotta</h3>
+              <p>Silky, delicate and creamy</p>
+            </div>
+            <span class="price">₹220</span>
+          </div>
+          <button class="add-btn" data-name="Vanilla Panna Cotta" data-price="220">
+            Add to basket <i data-lucide="plus"></i>
+          </button>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- FEATURE -->
+
+    <section class="feature-section">
+      <div class="feature-image">
+        <img src="https://images.unsplash.com/photo-1511920170033-f8396924c348?w=1000&auto=format&fit=crop&q=85" alt="Coffee served in a cafe">
+      </div>
+
+      <div class="feature-content">
+        <p class="eyebrow">MORE THAN JUST A BAKERY</p>
+        <h2>Slow mornings.<br><em>Sweet moments.</em></h2>
+        <p>
+          A warm cup of coffee, a freshly baked croissant
+          and nowhere else to be. We believe the best
+          moments are often the simplest ones.
+        </p>
+        <a href="#contact" class="primary-btn">Find your corner <i data-lucide="arrow-up-right"></i></a>
+      </div>
+    </section>
+
+    <!-- STORY -->
+
+    <section class="story-section section-padding" id="story">
+      <div class="story-content">
+        <p class="eyebrow">A LITTLE ABOUT US</p>
+        <h2>Made slowly.<br><em>Loved endlessly.</em></h2>
+        <p>
+          Maison Crème was imagined as a place where
+          craftsmanship meets comfort. From buttery
+          pastries to beautifully layered cakes, every
+          creation is inspired by the simple pleasure
+          of sharing something delicious.
+        </p>
+        <p>
+          We believe good food deserves time, quality
+          ingredients and a little bit of love.
+        </p>
+        <a href="#gallery" class="text-btn">Take a little look <i data-lucide="arrow-up-right"></i></a>
+      </div>
+
+      <div class="story-image">
+        <img src="https://images.unsplash.com/photo-1550617931-e17a7b70dce2?w=900&auto=format&fit=crop&q=85" alt="Artisan bakery treats">
+        <div class="story-stamp">MADE WITH<br>LOVE & BUTTER</div>
+      </div>
+    </section>
+
+    <!-- QUOTE -->
+
+    <section class="quote-section">
+      <p class="eyebrow">A SWEET LITTLE REMINDER</p>
+      <h2>"Life is short.<br>Make it <em>sweet.</em>"</h2>
+      <span>THE MAISON CRÈME PHILOSOPHY</span>
+    </section>
+
+    <!-- GALLERY -->
+
+    <section class="gallery-section section-padding" id="gallery">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">A FEAST FOR THE EYES</p>
+          <h2>Sweet little <em>details.</em></h2>
+        </div>
+      </div>
+
+      <div class="gallery-grid">
+        <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?w=700&auto=format&fit=crop&q=85" alt="Fresh bakery bread">
+        <img src="https://images.unsplash.com/photo-1509365465985-25d11c17e812?w=700&auto=format&fit=crop&q=85" alt="Freshly baked pastries">
+        <img src="https://images.unsplash.com/photo-1495147466023-ac5c588e2e94?w=700&auto=format&fit=crop&q=85" alt="Sweet dessert">
+        <img src="https://images.unsplash.com/photo-1506459225024-1428097a7e18?w=700&auto=format&fit=crop&q=85" alt="Bakery preparation">
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+
+    <section class="contact-section" id="contact">
+      <div>
+        <p class="eyebrow">COME SAY BONJOUR</p>
+        <h2>Your table<br>is <em>waiting.</em></h2>
+        <p class="contact-description">
+          Good coffee, beautiful desserts and a little
+          space to call your own.
+        </p>
+      </div>
+
+      <div class="contact-details">
+        <div>
+          <span>FIND US</span>
+          <p>Lucknow, Uttar Pradesh, India</p>
+        </div>
+        <div>
+          <span>OPENING HOURS</span>
+          <p>Monday – Sunday<br>10:00 AM – 10:00 PM</p>
+        </div>
+        <div>
+          <span>GET IN TOUCH</span>
+          <p>hello@maisoncreme.com</p>
+        </div>
+        <a href="https://www.google.com/maps/search/?api=1&query=bakeries+in+Lucknow" target="_blank" rel="noopener" class="primary-btn">
+          Explore location <i data-lucide="arrow-up-right"></i>
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+
+  <footer class="footer">
+    <a href="#" class="logo footer-logo">
+      MAISON <span>CRÈME</span>
+      <small>PÂTISSERIE & CAFÉ</small>
+    </a>
+
+    <p>Made with love, served with sweetness.</p>
+
+    <span>© 2026 MAISON CRÈME. ALL RIGHTS RESERVED.</span>
+  </footer>
+
+  <!-- CART -->
+
+  <div class="cart-toast" id="cartToast">
+    <i data-lucide="shopping-bag"></i>
+    <span id="cartMessage">Added to basket</span>
+    <strong id="cartCount">0</strong>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
